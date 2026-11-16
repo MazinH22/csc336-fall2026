@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sole Club | Sneaker Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Sole Club home">SOLE<span>CLUB</span><span class="brand-dot">.</span></a>
+      <span class="header-caption">EVERYDAY KICKS. BETTER PRICES.</span>
+      <span class="header-cart">SHOPPING CART <span id="header-cart-count">0</span></span>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">THE NEW ROTATION</p>
+      <h1 id="page-title">Find your next<br><em>favorite pair.</em></h1>
+      <p class="intro-copy">From everyday classics to gym-ready sneakers, build your rotation one pair at a time.</p>
+    </section>
+
+    <div class="shop-layout">
+      <section class="catalog-section" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE LINEUP</p>
+            <h2 id="catalog-title">Shop sneakers</h2>
+          </div>
+          <p id="product-count" class="product-count"></p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-control">
+            <label for="category-filter">Category</label>
+            <select id="category-filter">
+              <option value="all">All sneakers</option>
+              <option value="running">Running</option>
+              <option value="lifestyle">Lifestyle</option>
+              <option value="training">Training</option>
+            </select>
+          </div>
+
+          <div class="filter-control">
+            <label for="sort-by">Sort by</label>
+            <select id="sort-by">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+
+        <div class="selected-bar">
+          <p>Check the boxes on any cards to add several at once.</p>
+          <button id="add-selected" class="primary-button" disabled>Add Selected to Cart</button>
+        </div>
+      </section>
+
+      <aside class="cart-panel" aria-labelledby="cart-heading">
+        <div class="cart-header">
+          <div>
+            <p class="eyebrow">YOUR PICKS</p>
+            <h2 id="cart-heading">Shopping cart <span id="cart-count" class="cart-count">0</span></h2>
+          </div>
+        </div>
+
+        <p id="empty-cart" class="empty-cart">Your cart is empty.<span>Pick a pair (or three) to get started.</span></p>
+
+        <ul id="cart-items" class="cart-items" aria-live="polite"></ul>
+
+        <div class="cart-footer">
+          <p id="cart-total" class="cart-total">Total: $0.00 (0 items)</p>
+          <button id="clear-cart" class="clear-button" disabled>Clear cart</button>
+          <p class="cart-note">Demo storefront only. No checkout or payment required.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">SOLE CLUB &copy; 2026 · A CSC336 demo storefront</footer>
+</body>
+</html>
