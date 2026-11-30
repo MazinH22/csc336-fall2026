@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Stat Comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pokemon Stat Showdown</h1>
+        <p>Compare your favorite Pokemon using real stats!</p>
+    </header>
+
+    <main>
+
+        <section class="controls">
+            <h2>Choose Your Pokemon</h2>
+
+            <div class="selectors">
+                <div>
+                    <label for="pokemon1">Pokemon 1:</label>
+                    <select id="pokemon1">
+                        <option value="pikachu">Pikachu</option>
+                        <option value="charizard">Charizard</option>
+                        <option value="mewtwo">Mewtwo</option>
+                        <option value="greninja">Greninja</option>
+                        <option value="lucario">Lucario</option>
+                        <option value="umbreon">Umbreon</option>
+                        <option value="mimikyu-disguised">Mimikyu</option>
+                        <option value="eevee">Eevee</option>
+                        <option value="gengar">Gengar</option>
+                        <option value="rayquaza">Rayquaza</option>
+                        <option value="bulbasaur">Bulbasaur</option>
+                        <option value="gardevoir">Gardevoir</option>
+                        <option value="snorlax">Snorlax</option>
+                        <option value="dragonite">Dragonite</option>
+                        <option value="garchomp">Garchomp</option>
+                        <option value="lugia">Lugia</option>
+                        <option value="tyranitar">Tyranitar</option>
+                        <option value="blastoise">Blastoise</option>
+                        <option value="groudon">Groudon</option>
+                        <option value="metagross">Metagross</option>
+                        <option value="kyogre">Kyogre</option>
+                        <option value="infernape">Infernape</option>
+                        <option value="gyarados">Gyarados</option>
+                        <option value="espeon">Espeon</option>
+                        <option value="sylveon">Sylveon</option>
+                        <option value="zoroark">Zoroark</option>
+                        <option value="zacian">Zacian</option>
+                        <option value="urshifu-single-strike">Urshifu</option>
+                        <option value="arcanine">Arcanine</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="pokemon2">Pokemon 2:</label>
+                    <select id="pokemon2">
+                        <option value="charizard">Charizard</option>
+                        <option value="pikachu">Pikachu</option>
+                        <option value="mewtwo">Mewtwo</option>
+                        <option value="greninja">Greninja</option>
+                        <option value="lucario">Lucario</option>
+                        <option value="umbreon">Umbreon</option>
+                        <option value="mimikyu-disguised">Mimikyu</option>
+                        <option value="eevee">Eevee</option>
+                        <option value="gengar">Gengar</option>
+                        <option value="rayquaza">Rayquaza</option>
+                        <option value="bulbasaur">Bulbasaur</option>
+                        <option value="gardevoir">Gardevoir</option>
+                        <option value="snorlax">Snorlax</option>
+                        <option value="dragonite">Dragonite</option>
+                        <option value="garchomp">Garchomp</option>
+                        <option value="lugia">Lugia</option>
+                        <option value="tyranitar">Tyranitar</option>
+                        <option value="blastoise">Blastoise</option>
+                        <option value="groudon">Groudon</option>
+                        <option value="metagross">Metagross</option>
+                        <option value="kyogre">Kyogre</option>
+                        <option value="infernape">Infernape</option>
+                        <option value="gyarados">Gyarados</option>
+                        <option value="espeon">Espeon</option>
+                        <option value="sylveon">Sylveon</option>
+                        <option value="zoroark">Zoroark</option>
+                        <option value="zacian">Zacian</option>
+                        <option value="urshifu-single-strike">Urshifu</option>
+                        <option value="arcanine">Arcanine</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="pokemon-display">
+            <div class="pokemon-card">
+                <h2 id="name1">Pokemon 1</h2>
+                <img id="image1" alt="First Pokemon">
+                <p id="height1"></p>
+                <p id="weight1"></p>
+            </div>
+
+            <div class="pokemon-card">
+                <h2 id="name2">Pokemon 2</h2>
+                <img id="image2" alt="Second Pokemon">
+                <p id="height2"></p>
+                <p id="weight2"></p>
+            </div>
+        </section>
+
+        <p id="status">Loading Pokemon data...</p>
+
+        <section class="chart-section">
+            <h2>Pokemon Stats Comparison</h2>
+            <div class="chart-container">
+                <canvas id="statsChart"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Data provided by PokéAPI</p>
+    </footer>
+
+    <!-- Chart.js must load before our JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #222;
+    margin: 0;
+    text-align: center;
+}
+
+/* Page header */
+header {
+    background-color: #e63946;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Pokemon selection area */
+.controls {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.selectors {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.selectors label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+select {
+    padding: 10px;
+    width: 180px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Pokemon comparison cards */
+.pokemon-display {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.pokemon-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 400px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-card h2 {
+    text-transform: capitalize;
+}
+
+.pokemon-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Loading and error message */
+#status {
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Chart area */
+.chart-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Adjust the layout for smaller screens */
+@media (max-width: 600px) {
+    .selectors {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .pokemon-card {
+        width: 100%;
+    }
+
+    .chart-container {
+        height: 350px;
+    }
+}
