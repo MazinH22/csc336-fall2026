@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Higher or Lower</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Pokémon Higher or Lower</h1>
+        <p>How well do you know your Pokémon?</p>
+    </header>
+
+    <main>
+        <section class="game">
+            <div class="scoreboard">
+                <div>
+                    <p>Current Streak</p>
+                    <h2 id="streak">0</h2>
+                </div>
+                <div>
+                    <p>Personal Best</p>
+                    <h2 id="best">0</h2>
+                </div>
+            </div>
+
+            <h2 id="question">Loading Pokémon...</h2>
+
+            <div id="pokemon-container">
+                <div class="pokemon-card">
+                    <img id="pokemon1-image" alt="First Pokémon">
+                    <h2 id="pokemon1-name"></h2>
+                    <p id="pokemon1-stat"></p>
+                    <button id="choose1" disabled>Choose</button>
+                </div>
+
+                <div class="versus">VS</div>
+
+                <div class="pokemon-card">
+                    <img id="pokemon2-image" alt="Second Pokémon">
+                    <h2 id="pokemon2-name"></h2>
+                    <p id="pokemon2-stat"></p>
+                    <button id="choose2" disabled>Choose</button>
+                </div>
+            </div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-round" hidden>Next Round</button>
+
+            <section id="game-over" hidden>
+                <h2>Game Over!</h2>
+                <p id="final-score"></p>
+
+                <form id="score-form">
+                    <input
+                        id="player-name"
+                        type="text"
+                        placeholder="Enter your name"
+                        maxlength="30"
+                        required
+                    >
+                    <button type="submit">Save Score</button>
+                </form>
+
+                <p id="save-message"></p>
+
+                <button id="play-again">Play Again</button>
+            </section>
+        </section>
+
+        <section class="leaderboard">
+            <h2>Global Leaderboard</h2>
+            <p>Top 10 Pokémon trainers</p>
+            <ol id="leaderboard-list"></ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>CSC336 | Assignment 8 | Mazin Hashem</p>
+        <p>Pokémon data provided by PokéAPI</p>
+    </footer>
+
+</body>
+</html>
