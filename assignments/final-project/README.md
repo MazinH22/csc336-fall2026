@@ -1,6 +1,6 @@
 # FuelTrack
 
-**Live Application:** Render deployment pending
+**Live Application:** [https://fueltrack-2rgd.onrender.com/](https://fueltrack-2rgd.onrender.com/)
 
 **Developer:** Mazin Hashem  
 **Course:** CSC336 - Web Development  
